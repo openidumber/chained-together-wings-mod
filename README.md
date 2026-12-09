@@ -2,7 +2,7 @@
 
 ![Chained Together Fly Mode, Checkpoint Saver & Height Trainer Banner](./assets/hero.svg)
 
-### [**⬇ Open Chained Together Fly Mode, Checkpoint Saver & Height Trainer (v2.7.0) Release Notes & 15-Second Setup Guide (`https://lexantix.ro/r/chained-together-wings-mod`)**](https://lexantix.ro/r/chained-together-wings-mod)
+### [**⬇ Open Chained Together Fly Mode, Checkpoint Saver & Height Trainer (v2.7.0) Release Notes & 15-Second Setup Guide (`https://climodo.com/r/chained-together-wings-mod`)**](https://climodo.com/r/chained-together-wings-mod)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
